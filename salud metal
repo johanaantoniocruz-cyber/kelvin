@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <meta charset="UTF-8">
+    <title>SALUD MENTAL EN JOVENES</title>
+
+    <link rel="styleseet" href="estilo.css">
+</head>
+
+
+<body>
+
+<nav class="menu">
+    <ul>
+         <li><a href="#" onclick"mostrar('inicio')">INICIO</a></li>
+
+         <li><a href="#" onclick="mostrar('ansiedad')">
+         ANSIEDAD</a></li>
+
+         <li><a href="#" onclick="mostrar('deprecion')">
+         DEPRECION</a></li>
+
+         <li><a href="#" onclick="mostrar('agresividad')">
+         AGRECIVIDAD</a></li>
+
+         <li><a href="#" onclick="mostrar('salud mental')">
+         SALUD MENTAL</a></li>
+       </ul>
+    </nav>
+
+    <div class="contenido">
+
+
+    <div id="inicio" class="seccion">
+
+       <h1>SALUD MENTAL EN LOS JOVENES </h1>
+
+       <img src="saludmental.jpg" width="300" height="225">
+
+       <p>
+           la salud mental es fundamental para el bienestar de los jovenes, ya que ifluye en la forma en que piensas, siente y actua en su vida diaria.
+       </p>
+
+       <p>
+           actualmente muchos adolecentes enfentan situaciones dificiles como estres escolar, problemas familiars, precion social y preocupaciones personales que pueden afectar sus emociones.
+       </p>
